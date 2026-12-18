@@ -1,0 +1,55 @@
+name: Красный лес · Pages
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'public/**'
+      - '.github/workflows/pages.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Проверить файлы и ссылки
+        run: |
+          node --check public/forest.js
+          node --check public/season.js
+          node - <<'JS'
+          const fs = require('node:fs'), assert = require('node:assert/strict')
+          global.window = {}
+          require('./public/season.js')
+          const s = window.SEASON
+          assert(Number.isInteger(s.total) && s.total>0)
+          assert(s.episodes.length<=s.total && s.episodes.length>0)
+          for(const [i,e] of s.episodes.entries()) {
+            assert(e.kind==='episode' || (e.kind==='teaser' && i===s.episodes.length-1))
+            assert(fs.existsSync('public/assets/'+e.image))
+          }
+          for (const e of [...s.episodes, s.special, s.next].filter(Boolean)) {
+            assert(/^https:\/\/www\.instagram\.com\/(?:p|reel)\/[a-zA-Z0-9_-]+\/?$/.test(e.url))
+          }
+          for (const f of s.stills) assert(fs.existsSync('public/assets/'+f[0]))
+          for (const file of fs.readdirSync('public',{recursive:true})) {
+            if(!/^(index\.html|forest\.css|forest\.js|season\.js|assets|assets\/[\w.-]+\.(webp|avif|png|jpg|svg))$/.test(file)) throw Error(file)
+            if (fs.lstatSync('public/'+file).isSymbolicLink()) throw Error(file)
+          }
+          JS
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+      - id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 104" fill="#ed4439">
+<title>Красный лес</title>
+<g transform="rotate(-8 50 52)">
+<path fill-rule="evenodd" d="M8 68C7 54 14 42 26 42C35 43 40 47 49 43C60 39 83 35 90 57C98 81 76 93 59 95C36 100 11 92 8 68Z M49 48L38 64H44L32 76H40L25 87L46 83V95H52V83L74 87L59 75H67L54 63H60Z"/>
+<ellipse cx="12" cy="35" rx="8.1" ry="12.5" transform="rotate(-21 12 35)"/>
+<ellipse cx="29" cy="25" rx="8.5" ry="13" transform="rotate(-12 29 25)"/>
+<ellipse cx="49" cy="21" rx="8.8" ry="13.5"/>
+<ellipse cx="69" cy="23" rx="8.3" ry="13" transform="rotate(12 69 23)"/>
+<ellipse cx="86" cy="32" rx="7.5" ry="11.9" transform="rotate(21 86 32)"/>
+<path d="M4 23L2 13L9 20ZM22 11L23 1L28 9ZM45 5L49 0L52 5ZM68 7L74 0L74 10ZM88 17L96 10L93 21Z"/>
+</g></svg>

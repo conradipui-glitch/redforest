@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090f1c"><meta name="description" content="Авторские мультфильмы «Красного леса». Сказки после заката, первый сезон. Новая сказка по средам и субботам.">
+<meta property="og:title" content="Сказки после заката · Красный лес">
+<meta property="og:image" content="https://conradipui-glitch.github.io/redforest/assets/after-sunset.webp">
+<meta property="og:description" content="Кто стучит с той стороны Луны? Смотрите сказки Василисы и Дракоши.">
+<link rel="icon" href="assets/paw.svg"><link rel="stylesheet" href="forest.css">
+<title>Сказки после заката · Красный лес</title>
+<script defer src="season.js"></script><script defer src="forest.js"></script>
+</head>
+<body id="top">
+<svg style="display:none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+<symbol id="ig" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></g><circle cx="17.65" cy="6.6" r="1.22" fill="currentColor"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" d="M6 5.2q0-2.5 2.3-1.3L20 10.6q2.1 1.4 0 2.8L8.3 20.1Q6 21.3 6 18.8Z"/></symbol>
+<symbol id="lock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6"><rect x="5" y="10.5" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 5v2.5"/></g></symbol>
+<symbol id="star" viewBox="0 0 24 24"><path d="M12 0C13.3 10 14 10 23 12C14 13.4 13.2 14.6 12 24C10.7 14 10 14 1 12C10 10.5 10.8 9.6 12 0Z" fill="currentColor"/></symbol>
+</defs></svg>
+<a class="skip" href="#episodes">К сериям</a>
+<header><div class="wrap bar">
+<a class="brand" href="#top"><img src="assets/paw.svg" alt="" width="48" height="50">Красный лес</a>
+<nav aria-label="Разделы сайта"><a href="#episodes">Серии</a><a href="#characters">Герои</a><a href="#stills">Кадры</a></nav>
+<div class="end"><button id="motion" aria-label="Остановить анимацию" title="Остановить анимацию"><span></span></button><a id="insta" class="outside" target="_blank" rel="noopener noreferrer"><svg><use href="#ig"/></svg><span>Instagram</span><span aria-hidden="true">↗</span></a><button id="menu" aria-label="Меню" aria-expanded="false">☰</button></div>
+</div></header>
+<main>
+<section id="hero"><div class="art"><img id="landscape" alt="" fetchpriority="high"><div id="light"></div><canvas aria-hidden="true" id="snow"></canvas></div>
+<div class="wrap hero-copy"><div class="kicker" id="kicker"></div><h1></h1><p id="intro"></p><div id="buttons"></div></div></section>
+<noscript>Смотрите в Instagram <a href="https://www.instagram.com/p/DhGcuZ4Ky69/">первую серию</a> и <a href="https://www.instagram.com/p/DhGkRXDK7Vv/">тизер второй</a>.</noscript>
+<section id="episodes" class="wrap part">
+<div class="section-line"><div><h2>Календарь серий</h2><div class="rhythm"></div></div>
+<div class="pager"><button id="all"></button><button class="round prev" aria-label="Предыдущие серии"><svg><use href="#arrow"/></svg></button><button class="round more" aria-label="Следующие серии"><svg><use href="#arrow"/></svg></button></div>
+</div>
+<div id="grid" aria-live="polite"></div><div id="pages"></div>
+<div id="final" hidden></div>
+</section>
+<section id="characters" class="wrap part"><div class="sep"></div><h2>Герои сказок</h2><div id="cast"></div></section>
+<section id="stills" class="wrap part"><div class="section-line"><h2>Кадры из сказок</h2><span id="enlarge">Нажмите на кадр, чтобы рассмотреть</span></div><div id="gallery"></div></section>
+</main>
+<footer class="wrap"><a href="#top" class="brand"><img src="assets/paw.svg" alt="" width="40" height="42">Красный лес</a><span>© 2026 Красный лес</span><a href="#top">Наверх ↑</a></footer>
+<dialog aria-labelledby="heading"><button id="close" class="round" aria-label="Закрыть">×</button><div id="detail"></div><div class="dialog-bar"><button class="round prev" aria-label="Назад"><svg><use href="#arrow"/></svg></button><span id="counter"></span><button class="round more" aria-label="Дальше"><svg><use href="#arrow"/></svg></button></div></dialog>
+</body></html>
