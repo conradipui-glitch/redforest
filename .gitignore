@@ -1,0 +1,20 @@
+# Только общедоступная витрина и иллюстрации
+/*
+!/.gitignore
+!/README.md
+!/.github/
+!/.github/workflows/
+!/.github/workflows/pages.yml
+!/public/
+/public/*
+!/public/index.html
+!/public/forest.css
+!/public/forest.js
+!/public/season.js
+!/public/assets/
+/public/assets/*
+!/public/assets/*.webp
+!/public/assets/*.svg
+!/public/assets/*.jpg
+!/public/assets/*.png
+!/public/assets/*.avif
