@@ -6,7 +6,7 @@ window.SEASON = {
   description: 'Однажды в окно Василисы постучали. Оказалось, кому-то срочно нужно открыть Луну.',
   episodes: [
     {kind:'episode',title:'Открой Луну!',url:'https://www.instagram.com/p/DhGcuZ4Ky69/',image:'s102.43.webp',position:'50% 30%'},
-    {kind:'teaser',title:'Дракоша и первая звезда',url:'https://www.instagram.com/p/DhGkRXDK7Vv/',image:'t-s16.3.webp',position:'50% 40%'}
+    {kind:'episode',title:'Дракоша и первая звезда',url:'https://www.instagram.com/p/DhH1FWzKeDW/',image:'t-s16.3.webp',position:'50% 40%'}
   ],
   special: null, next: null,
   cast: [
